@@ -4,8 +4,7 @@ AI module of **TrackSure AU**, a smart university bus tracking system (Final Yea
 
 This repository contains the machine learning model that predicts **when a university bus will reach each stop (ETA)** and **whether it will be late**, plus the **FastAPI server** that the TrackSure backend calls in real time.
 
-> Team: Hassan Zameer (232381) · Abdul Basit (232459) · Burhan Ali Kiyani (232519)
-> Supervisor: Mr Daniyal Haider
+
 
 ---
 
